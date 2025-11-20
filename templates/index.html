@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>中藥方劑查詢</title>
+</head>
+<body>
+    <h1>輸入 FNO ID 範圍</h1>
+    <form action="/query" method="post">
+        起始 ID: <input type="number" name="start_id" required>
+        結束 ID: <input type="number" name="end_id" required>
+        <button type="submit">查詢並下載 Excel</button>
+    </form>
+</body>
+</html>
